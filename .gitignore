@@ -33,3 +33,5 @@
 __pycache__/
 *.pyc
 .venv/
+# Transcripts (not published)
+voice-memo/transcripts/
